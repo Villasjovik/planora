@@ -1,0 +1,9 @@
+{
+  "svgPath": "planora.svg",
+  "svgFilename": "planora.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://planorashop.com/cdn/shop/files/PLANORA_LOGO_BLACK_cb8de962-3900-4921-a485-5cdf36bdffe3.png"
+}
